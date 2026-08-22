@@ -1,0 +1,687 @@
+# SOFTWARE REQUIREMENTS SPECIFICATION (SRS)
+
+## Road Guardian Portal
+
+### Road Issue Reporting & Monitoring System
+
+**Project Type:** Frontend Web Application
+**Academic Level:** B.Tech – 2nd Year
+**Branch:** Computer Science Engineering
+**Document Type:** Software Requirements Specification
+
+---
+
+# 1. Introduction
+
+## 1.1 Purpose
+
+The purpose of this Software Requirements Specification (SRS) document is to define the requirements, functionality, constraints, and overall behavior of the **Road Guardian Portal – Road Issue Reporting & Monitoring System**.
+
+The system is designed to provide a user-friendly web interface through which citizens can report road-related problems such as potholes, damaged roads, broken street lights, waterlogging, and other infrastructure issues.
+
+This document describes the functional and non-functional requirements of the proposed system and provides a foundation for its design and development.
+
+---
+
+## 1.2 Project Scope
+
+The **Road Guardian Portal** is a web-based application focused on simplifying the process of reporting and monitoring road-related issues.
+
+The system allows users to:
+
+* View information about the portal.
+* Report road-related issues.
+* Select the category of an issue.
+* Enter a description of the problem.
+* Provide location details.
+* Upload an image of the issue.
+* View submitted issues.
+* Monitor the status of reported issues.
+
+The project primarily focuses on **frontend development and user interface design**.
+
+In future versions, the system can be connected to a backend server and database for permanent storage and real-time management of reports.
+
+---
+
+# 2. Overall Description
+
+## 2.1 Product Perspective
+
+The Road Guardian Portal is designed as a standalone frontend web application.
+
+The proposed architecture can be represented as:
+
+```text
+              ┌─────────────────────┐
+              │        User         │
+              └──────────┬──────────┘
+                         │
+                         ▼
+              ┌─────────────────────┐
+              │  Road Guardian      │
+              │      Portal         │
+              └──────────┬──────────┘
+                         │
+          ┌──────────────┼──────────────┐
+          ▼              ▼              ▼
+     Report Issue    View Issues    Dashboard
+          │              │              │
+          └──────────────┼──────────────┘
+                         ▼
+                  Issue Monitoring
+```
+
+The current frontend version manages the user interface and interaction. Backend and database integration can be added in future development.
+
+---
+
+## 2.2 Product Functions
+
+The major functions of the system include:
+
+1. Home page
+2. User dashboard
+3. Road issue reporting
+4. Issue categorization
+5. Issue description
+6. Location entry
+7. Image upload
+8. Issue listing
+9. Issue status monitoring
+10. Responsive user interface
+
+---
+
+## 2.3 User Classes
+
+### 2.3.1 Citizen/User
+
+The citizen is the primary user of the application.
+
+The user can:
+
+* Access the website.
+* View reported issues.
+* Submit a new road issue.
+* Provide issue details.
+* Upload an image.
+* Check the status of an issue.
+
+### 2.3.2 Administrator
+
+An administrator can be included in future versions of the system.
+
+The administrator may:
+
+* View all reported issues.
+* Verify submitted reports.
+* Update issue status.
+* Manage issue categories.
+* Monitor unresolved issues.
+* View system statistics.
+
+---
+
+# 3. Functional Requirements
+
+## FR-01: Home Page
+
+The system shall provide a homepage containing:
+
+* Project name
+* Navigation menu
+* Introduction
+* Purpose of the portal
+* Call-to-action for reporting an issue
+* Basic information about the system
+
+---
+
+## FR-02: Issue Reporting
+
+The system shall provide a form through which users can report road-related problems.
+
+The form should contain:
+
+* Issue category
+* Issue title
+* Description
+* Location
+* Image upload
+* Submit button
+
+---
+
+## FR-03: Issue Category
+
+The system shall allow users to select the category of the reported issue.
+
+Possible categories include:
+
+* Pothole
+* Damaged Road
+* Broken Street Light
+* Waterlogging
+* Damaged Road Sign
+* Traffic-related Issue
+* Other
+
+---
+
+## FR-04: Issue Description
+
+The system shall allow users to enter a detailed description of the problem.
+
+The description should help authorities understand:
+
+* What the problem is.
+* Where it is located.
+* How serious the problem is.
+* Any additional relevant information.
+
+---
+
+## FR-05: Location Information
+
+The system shall allow users to provide the location of the road issue.
+
+The location may be entered manually in the current version.
+
+Future versions may support GPS and map-based location selection.
+
+---
+
+## FR-06: Image Upload
+
+The system shall provide an option for users to upload an image related to the reported issue.
+
+The image can help provide visual information about the reported road problem.
+
+---
+
+## FR-07: Form Validation
+
+The system shall validate the issue reporting form before submission.
+
+For example:
+
+* Required fields must not be empty.
+* Valid information should be entered.
+* Appropriate image formats should be accepted.
+* Invalid submissions should display an appropriate error message.
+
+---
+
+## FR-08: Issue Submission
+
+After successful form validation, the system shall display a confirmation message indicating that the issue has been submitted successfully.
+
+Example:
+
+> "Your road issue has been reported successfully."
+
+---
+
+## FR-09: Issue Listing
+
+The system shall provide a page where reported issues can be displayed.
+
+Each issue may contain:
+
+* Issue title
+* Category
+* Location
+* Description
+* Image
+* Date
+* Status
+
+---
+
+## FR-10: Issue Status
+
+The system shall display the current status of reported issues.
+
+Possible statuses include:
+
+```text
+Pending
+   ↓
+Under Review
+   ↓
+In Progress
+   ↓
+Resolved
+```
+
+---
+
+## FR-11: Dashboard
+
+The system shall provide a dashboard containing summarized issue information.
+
+The dashboard may display:
+
+* Total Issues
+* Pending Issues
+* Issues Under Review
+* Issues In Progress
+* Resolved Issues
+
+---
+
+## FR-12: Responsive Interface
+
+The system shall provide a responsive interface that works properly on:
+
+* Desktop
+* Laptop
+* Tablet
+* Mobile devices
+
+---
+
+# 4. Non-Functional Requirements
+
+## 4.1 Performance
+
+* Pages should load quickly.
+* User interactions should provide quick feedback.
+* The application should avoid unnecessary delays.
+
+---
+
+## 4.2 Usability
+
+The application should have:
+
+* Simple navigation
+* Clear buttons
+* Readable text
+* Understandable forms
+* Consistent layout
+* User-friendly error messages
+
+---
+
+## 4.3 Reliability
+
+The application should behave consistently during normal usage.
+
+Form submissions should be validated before processing.
+
+---
+
+## 4.4 Maintainability
+
+The project should use a structured and modular codebase.
+
+If React.js is used, reusable components should be created wherever possible.
+
+Example:
+
+```text
+Navbar
+Footer
+IssueCard
+ReportForm
+DashboardCard
+StatusBadge
+```
+
+---
+
+## 4.5 Scalability
+
+The system should be designed so that future features can be added without completely redesigning the application.
+
+Possible future integrations include:
+
+* Backend APIs
+* Database
+* Authentication
+* Maps
+* Notifications
+* AI-based road damage detection
+
+---
+
+## 4.6 Compatibility
+
+The application should work with modern web browsers such as:
+
+* Google Chrome
+* Microsoft Edge
+* Mozilla Firefox
+* Safari
+
+---
+
+## 4.7 Security
+
+The current frontend version should avoid storing sensitive user information unnecessarily.
+
+Future backend implementation should include:
+
+* Secure authentication
+* Authorization
+* Input validation
+* Secure API communication
+* Protection of user data
+
+---
+
+# 5. User Interface Requirements
+
+## 5.1 Navigation Bar
+
+The navigation bar should provide access to important sections such as:
+
+* Home
+* Report Issue
+* Issues
+* Dashboard
+* About
+
+---
+
+## 5.2 Report Issue Page
+
+The report page should contain:
+
+```text
+-----------------------------------------
+          REPORT ROAD ISSUE
+-----------------------------------------
+
+Issue Title:       [______________]
+
+Category:          [ Select Category ]
+
+Description:       [______________]
+                   [______________]
+
+Location:          [______________]
+
+Upload Image:      [ Choose File ]
+
+                [ SUBMIT REPORT ]
+
+-----------------------------------------
+```
+
+---
+
+## 5.3 Dashboard
+
+The dashboard should provide visual summaries of reported issues.
+
+Example:
+
+```text
+┌────────────┐ ┌────────────┐
+│ Total      │ │ Pending    │
+│   120      │ │    35      │
+└────────────┘ └────────────┘
+
+┌────────────┐ ┌────────────┐
+│ In Progress│ │ Resolved   │
+│    25      │ │    60      │
+└────────────┘ └────────────┘
+```
+
+---
+
+# 6. System Requirements
+
+## 6.1 Hardware Requirements
+
+Minimum requirements:
+
+* Processor: Intel Core i3 or equivalent
+* RAM: 4 GB
+* Storage: 500 MB available space
+* Display: 1366 × 768 or higher
+* Internet connection
+
+---
+
+## 6.2 Software Requirements
+
+The following software may be required:
+
+* Windows / Linux / macOS
+* Visual Studio Code
+* Google Chrome / Microsoft Edge
+* Git
+* GitHub
+* Node.js
+* npm
+
+---
+
+# 7. Technology Stack
+
+## Frontend
+
+* HTML5
+* CSS3
+* JavaScript
+* React.js
+* Tailwind CSS *(if implemented)*
+
+## Development Tools
+
+* Visual Studio Code
+* Git
+* GitHub
+* npm
+
+---
+
+# 8. System Workflow
+
+The basic workflow of the application is:
+
+```text
+        START
+          │
+          ▼
+     Open Website
+          │
+          ▼
+       Dashboard
+          │
+          ▼
+    Report an Issue
+          │
+          ▼
+   Enter Issue Details
+          │
+          ▼
+     Form Validation
+          │
+     ┌────┴────┐
+     │         │
+   Invalid    Valid
+     │         │
+     ▼         ▼
+ Show Error  Submit
+               │
+               ▼
+        Issue Recorded
+               │
+               ▼
+        Monitor Status
+               │
+               ▼
+             END
+```
+
+---
+
+# 9. Use Case Description
+
+## Use Case: Report Road Issue
+
+**Actor:** Citizen/User
+
+**Precondition:**
+The user has access to the Road Guardian Portal.
+
+**Main Flow:**
+
+1. User opens the website.
+2. User selects "Report Issue".
+3. System displays the reporting form.
+4. User enters the issue title.
+5. User selects an issue category.
+6. User enters the description.
+7. User enters the location.
+8. User uploads an image.
+9. User submits the form.
+10. System validates the information.
+11. System confirms successful submission.
+
+**Postcondition:**
+The road issue is added to the list of reported issues.
+
+---
+
+# 10. Data Requirements
+
+Each road issue may contain the following information:
+
+| Field       | Description                    |
+| ----------- | ------------------------------ |
+| Issue ID    | Unique identifier of the issue |
+| Title       | Name/title of the issue        |
+| Category    | Type of road problem           |
+| Description | Detailed explanation           |
+| Location    | Location of the issue          |
+| Image       | Image related to the issue     |
+| Date        | Date of reporting              |
+| Status      | Current issue status           |
+
+---
+
+# 11. Error Handling
+
+The system should provide appropriate feedback for invalid inputs.
+
+Examples:
+
+* Empty required fields
+* Invalid image format
+* Missing issue category
+* Missing location
+* Invalid form submission
+
+Example message:
+
+```text
+Please enter all required fields.
+```
+
+---
+
+# 12. Testing Requirements
+
+The application should be tested for:
+
+### Functional Testing
+
+* Report submission
+* Form validation
+* Category selection
+* Image upload
+* Issue display
+* Status display
+
+### UI Testing
+
+* Button functionality
+* Navigation
+* Form layout
+* Dashboard layout
+
+### Responsive Testing
+
+The application should be tested on:
+
+* Desktop
+* Laptop
+* Tablet
+* Mobile
+
+### Browser Testing
+
+The application should be tested on modern browsers such as Chrome, Edge, and Firefox.
+
+---
+
+# 13. Future Enhancements
+
+The following features can be implemented in future versions:
+
+1. User registration and login.
+2. Admin authentication.
+3. Backend API.
+4. MySQL/MongoDB database.
+5. Google Maps integration.
+6. GPS-based location detection.
+7. Real-time notifications.
+8. Email notifications.
+9. Admin issue management.
+10. AI-based pothole detection.
+11. Automatic severity detection.
+12. Analytics dashboard.
+13. Mobile application.
+14. Citizen feedback and rating system.
+
+---
+
+# 14. Limitations
+
+The current version of the project has some limitations:
+
+* It is primarily a frontend application.
+* Permanent database storage may not be available.
+* Real-time notifications are not implemented.
+* Authentication may not be implemented.
+* GPS/map integration may be part of future development.
+* Actual communication with government authorities is outside the current project scope.
+
+---
+
+# 15. Expected Outcome
+
+The expected outcome of the project is a responsive and user-friendly web application that demonstrates how a digital platform can simplify road issue reporting and monitoring.
+
+The project will also demonstrate practical knowledge of:
+
+* Frontend development
+* UI/UX design
+* Responsive web design
+* JavaScript
+* React.js
+* Form handling
+* Component-based development
+* Git and GitHub
+
+---
+
+# 16. Conclusion
+
+The **Road Guardian Portal – Road Issue Reporting & Monitoring System** is designed to provide a simple and organized platform for reporting road-related problems.
+
+The project focuses on solving a practical civic problem through frontend technology. It provides users with an intuitive interface to report issues and monitor their status.
+
+As a second-year B.Tech project, the system provides valuable practical experience in designing and developing a real-world web application. In the future, backend services, databases, maps, authentication, notifications, and AI-based road damage detection can be integrated to transform the project into a complete road monitoring solution.
+
+---
+
+# 17. Project Keywords
+
+**Road Guardian Portal, Road Issue Reporting, Road Monitoring, Frontend Development, React.js, JavaScript, Responsive Web Design, Smart City, Civic Technology, Road Safety**
