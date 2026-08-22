@@ -1,0 +1,201 @@
+# SYNOPSIS
+
+## Project Title
+
+**Road Guardian Portal – Road Issue Reporting & Monitoring System**
+
+## 1. Introduction
+
+Road infrastructure plays an important role in the safety and daily life of citizens. Problems such as potholes, damaged roads, broken street lights, waterlogging, and damaged road signs can cause inconvenience and accidents. However, reporting these problems and tracking their resolution can often be difficult.
+
+The **Road Guardian Portal** is a web-based frontend application designed to provide a simple and user-friendly platform for reporting and monitoring road-related issues. Users can submit information about road problems along with details such as issue category, description, location, and image. The system provides an organized interface through which reported issues can be viewed and their status can be monitored.
+
+This project focuses on applying frontend development concepts to solve a practical real-world problem.
+
+---
+
+## 2. Problem Statement
+
+There is a need for an easy-to-use digital platform through which citizens can report road-related problems and monitor the progress of their complaints.
+
+Traditional reporting methods may involve visiting offices, making phone calls, or using different platforms, which can make the process time-consuming and difficult to track.
+
+Therefore, the proposed system aims to provide a centralized and user-friendly interface for road issue reporting and monitoring.
+
+---
+
+## 3. Objectives
+
+The main objectives of the **Road Guardian Portal** are:
+
+1. To develop a user-friendly web interface for reporting road issues.
+2. To allow users to provide details about reported problems.
+3. To categorize road issues for better organization.
+4. To provide an interface for monitoring reported issues.
+5. To display issue statuses such as Pending, In Progress, and Resolved.
+6. To design a responsive application that works on different screen sizes.
+7. To gain practical experience in frontend web development.
+8. To demonstrate how technology can be used to address real-world civic problems.
+
+---
+
+## 4. Proposed System
+
+The proposed system provides a digital platform where users can report road-related issues.
+
+The basic workflow is:
+
+**User → Report Issue → Enter Details → Submit Report → Monitor Status**
+
+Users can provide:
+
+* Issue category
+* Description of the problem
+* Location
+* Image of the issue
+* Other relevant information
+
+The reported issues can then be displayed on a dashboard where they can be monitored according to their current status.
+
+---
+
+## 5. Key Features
+
+### User Features
+
+* User-friendly homepage
+* Road issue reporting form
+* Issue category selection
+* Description field
+* Location information
+* Image upload option
+* View reported issues
+* Track issue status
+
+### Dashboard Features
+
+* Total number of issues
+* Pending issues
+* Issues in progress
+* Resolved issues
+* Recent reported issues
+* Organized issue information
+
+### UI Features
+
+* Responsive design
+* Clean and simple interface
+* Easy navigation
+* Reusable components
+* User-friendly forms
+
+---
+
+## 6. Technologies Used
+
+The project is primarily focused on frontend development.
+
+### Frontend Technologies
+
+* **HTML5** – Structure of web pages
+* **CSS3** – Styling and responsive design
+* **JavaScript** – Application logic and interactivity
+* **React.js** – Component-based user interface *(if used)*
+* **Tailwind CSS** – Styling and responsive UI *(if used)*
+
+### Development Tools
+
+* **Visual Studio Code**
+* **Git**
+* **GitHub**
+* **Node.js & npm** *(if using React)*
+
+---
+
+## 7. System Requirements
+
+### Hardware Requirements
+
+* Processor: Intel Core i3 or equivalent
+* RAM: Minimum 4 GB
+* Storage: Minimum 500 MB free space
+* Internet connection
+
+### Software Requirements
+
+* Windows/Linux/macOS
+* Visual Studio Code
+* Modern web browser such as Chrome, Edge, or Firefox
+* Node.js and npm *(for React-based implementation)*
+
+---
+
+## 8. Methodology
+
+The project will be developed in the following stages:
+
+### Phase 1 – Requirement Analysis
+
+Identify common road-related problems and determine the features required in the system.
+
+### Phase 2 – UI/UX Design
+
+Design the layout of the homepage, reporting form, dashboard, and issue monitoring pages.
+
+### Phase 3 – Frontend Development
+
+Implement the user interface using HTML, CSS, JavaScript, and React.js if applicable.
+
+### Phase 4 – Form and State Management
+
+Implement issue reporting forms, validation, and management of issue information on the frontend.
+
+### Phase 5 – Testing
+
+Test the application for responsiveness, navigation, form validation, and usability.
+
+### Phase 6 – Deployment
+
+Deploy the completed frontend application using a suitable hosting platform such as GitHub Pages, Vercel, or Netlify.
+
+---
+
+## 9. Expected Outcome
+
+The expected outcome of this project is a functional and responsive web application that provides an easy way for users to report road-related issues and monitor their status.
+
+The project will demonstrate the practical application of frontend development concepts while addressing a real-world civic problem.
+
+---
+
+## 10. Future Scope
+
+The current project primarily focuses on the frontend. In the future, the system can be extended with:
+
+* User authentication and authorization
+* Backend API integration
+* Database for storing reports
+* GPS and Google Maps integration
+* Admin dashboard
+* Real-time issue tracking
+* Email/SMS notifications
+* Image-based road damage detection using AI
+* Automatic issue prioritization
+* Mobile application
+* Analytics and reporting
+
+---
+
+## 11. Conclusion
+
+The **Road Guardian Portal – Road Issue Reporting & Monitoring System** aims to provide a simple digital solution for reporting and monitoring road-related problems.
+
+The project demonstrates how modern frontend technologies can be used to create a responsive and user-friendly application for a real-world problem. As a B.Tech Computer Science project, it also provides practical experience in UI design, frontend development, form handling, responsive design, and software project development.
+
+With future integration of backend services, databases, maps, and AI-based detection, the system can be developed into a more comprehensive smart-city road monitoring platform.
+
+---
+
+## Keywords
+
+**Road Issue Reporting, Road Monitoring, Frontend Development, React.js, Responsive Web Design, Smart City, Civic Technology, Road Safety**
